@@ -1,0 +1,37 @@
+name: Refresh Sleeper League
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every four hours, UTC. GitHub can delay scheduled jobs slightly.
+    - cron: '23 */4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sleeper-league-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download league data and generate snapshots
+        run: python3 refresh_feed.py
+
+      - name: Commit latest snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Sleeper fantasy league data"
+            git push
+          else
+            echo "Nothing changed"
+          fi
