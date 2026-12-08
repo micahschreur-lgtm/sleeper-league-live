@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-08T05:27:56+00:00",
+  "published_at_utc": "2026-12-08T09:37:04+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -27,39 +27,65 @@
       "roster_id": 3,
       "team": "ConnorBassage",
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "points_for": 1744.02,
-        "points_against": 1409.3
+        "points_for": 1909.16,
+        "points_against": 1502.5
       },
-      "waiver_priority": 6,
+      "waiver_priority": 10,
       "waiver_budget_used": 0
     },
     {
       "roster_id": 7,
       "team": "Bear Down",
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0,
-        "points_for": 1669.8,
-        "points_against": 1521.86
+        "points_for": 1801.78,
+        "points_against": 1643.54
       },
-      "waiver_priority": 8,
+      "waiver_priority": 9,
       "waiver_budget_used": 0
     },
     {
       "roster_id": 1,
       "team": "The Commish",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "points_for": 1667.68,
-        "points_against": 1470.12
+        "points_for": 1802.84,
+        "points_against": 1571.88
       },
-      "waiver_priority": 9,
+      "waiver_priority": 8,
+      "waiver_budget_used": 0
+    },
+    {
+      "roster_id": 10,
+      "team": "Melby Sucks ",
+      "record": {
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 1621.52,
+        "points_against": 1531.3
+      },
+      "waiver_priority": 7,
+      "waiver_budget_used": 0
+    },
+    {
+      "roster_id": 2,
+      "team": "micahwins",
+      "record": {
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 1584.22,
+        "points_against": 1564.54
+      },
+      "waiver_priority": 6,
       "waiver_budget_used": 0
     },
     {
@@ -67,38 +93,12 @@
       "team": "Pookie Lover 69",
       "record": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "points_for": 1582.74,
-        "points_against": 1714.26
-      },
-      "waiver_priority": 10,
-      "waiver_budget_used": 0
-    },
-    {
-      "roster_id": 10,
-      "team": "Melby Sucks ",
-      "record": {
-        "wins": 6,
-        "losses": 6,
-        "ties": 0,
-        "points_for": 1499.99,
-        "points_against": 1456.88
+        "points_for": 1684.5,
+        "points_against": 1849.42
       },
       "waiver_priority": 5,
-      "waiver_budget_used": 0
-    },
-    {
-      "roster_id": 2,
-      "team": "micahwins",
-      "record": {
-        "wins": 6,
-        "losses": 6,
-        "ties": 0,
-        "points_for": 1461.66,
-        "points_against": 1476.62
-      },
-      "waiver_priority": 4,
       "waiver_budget_used": 0
     },
     {
@@ -106,12 +106,12 @@
       "team": "Jonasclark",
       "record": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "points_for": 1374.92,
-        "points_against": 1362.44
+        "points_for": 1462.84,
+        "points_against": 1484.99
       },
-      "waiver_priority": 3,
+      "waiver_priority": 4,
       "waiver_budget_used": 0
     },
     {
@@ -119,12 +119,12 @@
       "team": "Fishsayglubglub",
       "record": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "points_for": 1510.08,
-        "points_against": 1587.78
+        "points_for": 1584.5,
+        "points_against": 1709.3
       },
-      "waiver_priority": 2,
+      "waiver_priority": 3,
       "waiver_budget_used": 0
     },
     {
@@ -132,12 +132,12 @@
       "team": "jackroze21",
       "record": {
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "points_for": 1269.36,
-        "points_against": 1494.9
+        "points_for": 1391.04,
+        "points_against": 1626.88
       },
-      "waiver_priority": 7,
+      "waiver_priority": 2,
       "waiver_budget_used": 0
     },
     {
@@ -145,10 +145,10 @@
       "team": "Team",
       "record": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "points_for": 1358.52,
-        "points_against": 1644.62
+        "points_for": 1451.72,
+        "points_against": 1809.76
       },
       "waiver_priority": 1,
       "waiver_budget_used": 0
@@ -561,138 +561,6 @@
       ]
     },
     {
-      "roster_id": 5,
-      "team": "Pookie Lover 69",
-      "players": [
-        {
-          "player_id": "10236",
-          "name": "Dalton Kincaid",
-          "position": "TE",
-          "team": "BUF",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "11583",
-          "name": "Jonathon Brooks",
-          "position": "RB",
-          "team": "CAR",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury": "",
-          "slot": "FLEX"
-        },
-        {
-          "player_id": "11646",
-          "name": "Jalen Coker",
-          "position": "WR",
-          "team": "CAR",
-          "status": "Active",
-          "injury": "",
-          "slot": "FLEX"
-        },
-        {
-          "player_id": "12501",
-          "name": "Matthew Golden",
-          "position": "WR",
-          "team": "GB",
-          "status": "Active",
-          "injury": "Questionable",
-          "slot": "WR"
-        },
-        {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT",
-          "status": "Active",
-          "injury": "Out",
-          "slot": "RB"
-        },
-        {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "team": "JAX",
-          "status": "Active",
-          "injury": "",
-          "slot": "QB"
-        },
-        {
-          "player_id": "8144",
-          "name": "Chris Olave",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury": "",
-          "slot": "WR"
-        },
-        {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury": "Questionable",
-          "slot": "RB"
-        },
-        {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "status": "Active",
-          "injury": "",
-          "slot": "TE"
-        },
-        {
-          "player_id": "GB",
-          "name": "GB D/ST",
-          "position": "DEF",
-          "team": "",
-          "status": "",
-          "injury": "",
-          "slot": "DEF"
-        }
-      ]
-    },
-    {
       "roster_id": 10,
       "team": "Melby Sucks ",
       "players": [
@@ -966,6 +834,138 @@
         {
           "player_id": "BUF",
           "name": "BUF D/ST",
+          "position": "DEF",
+          "team": "",
+          "status": "",
+          "injury": "",
+          "slot": "DEF"
+        }
+      ]
+    },
+    {
+      "roster_id": 5,
+      "team": "Pookie Lover 69",
+      "players": [
+        {
+          "player_id": "10236",
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "team": "BUF",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "11583",
+          "name": "Jonathon Brooks",
+          "position": "RB",
+          "team": "CAR",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Active",
+          "injury": "",
+          "slot": "FLEX"
+        },
+        {
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "status": "Active",
+          "injury": "",
+          "slot": "FLEX"
+        },
+        {
+          "player_id": "12501",
+          "name": "Matthew Golden",
+          "position": "WR",
+          "team": "GB",
+          "status": "Active",
+          "injury": "Questionable",
+          "slot": "WR"
+        },
+        {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "status": "Active",
+          "injury": "Out",
+          "slot": "RB"
+        },
+        {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "status": "Active",
+          "injury": "",
+          "slot": "QB"
+        },
+        {
+          "player_id": "8144",
+          "name": "Chris Olave",
+          "position": "WR",
+          "team": "NO",
+          "status": "Active",
+          "injury": "",
+          "slot": "WR"
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury": "Questionable",
+          "slot": "RB"
+        },
+        {
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "status": "Active",
+          "injury": "",
+          "slot": "TE"
+        },
+        {
+          "player_id": "GB",
+          "name": "GB D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
