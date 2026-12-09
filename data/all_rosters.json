@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-09T01:45:29+00:00",
+  "published_at_utc": "2026-12-09T05:59:54+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -175,7 +175,7 @@
           "team": "KC",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "5850",
@@ -193,7 +193,7 @@
           "team": "CIN",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "6786",
@@ -220,7 +220,7 @@
           "team": "CIN",
           "status": "Active",
           "injury": "Out",
-          "slot": "WR"
+          "slot": "IR"
         },
         {
           "player_id": "7594",
@@ -298,7 +298,7 @@
           "team": "IND",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "TE"
         },
         {
           "player_id": "13279",
@@ -316,7 +316,7 @@
           "team": "NO",
           "status": "Active",
           "injury": "",
-          "slot": "WR"
+          "slot": "BN"
         },
         {
           "player_id": "13345",
@@ -334,7 +334,7 @@
           "team": "NE",
           "status": "Active",
           "injury": "",
-          "slot": "TE"
+          "slot": "BN"
         },
         {
           "player_id": "4984",
@@ -379,7 +379,7 @@
           "team": "NYJ",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "WR"
         },
         {
           "player_id": "8151",
@@ -511,7 +511,7 @@
           "team": "LAR",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "RB"
+          "slot": "FLEX"
         },
         {
           "player_id": "8167",
@@ -538,7 +538,7 @@
           "team": "SEA",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "RB"
         },
         {
           "player_id": "CIN",
@@ -1294,7 +1294,7 @@
           "team": "WAS",
           "status": "Active",
           "injury": "",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "12534",
@@ -1303,7 +1303,7 @@
           "team": "CHI",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "RB"
         },
         {
           "player_id": "13287",
@@ -1321,7 +1321,7 @@
           "team": "SF",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "FLEX"
+          "slot": "WR"
         },
         {
           "player_id": "5872",
@@ -1339,7 +1339,7 @@
           "team": "DEN",
           "status": "Active",
           "injury": "",
-          "slot": "WR"
+          "slot": "BN"
         },
         {
           "player_id": "7553",
@@ -1384,7 +1384,7 @@
           "team": "BAL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "DEN",
