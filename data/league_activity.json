@@ -1,8 +1,20 @@
 {
-  "published_at_utc": "2026-12-09T17:51:53+00:00",
+  "published_at_utc": "2026-12-09T21:30:15+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "David Montgomery",
+          "roster": "micahwins"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",

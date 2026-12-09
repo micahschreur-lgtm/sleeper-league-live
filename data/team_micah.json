@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-09T17:51:53+00:00",
+  "published_at_utc": "2026-12-09T21:30:15+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -123,7 +123,7 @@
         "team": "NYJ",
         "status": "Active",
         "injury": "",
-        "slot": "BN"
+        "slot": "RB"
       },
       {
         "player_id": "11620",
@@ -159,7 +159,7 @@
         "team": "SF",
         "status": "Active",
         "injury": "",
-        "slot": "RB"
+        "slot": "BN"
       },
       {
         "player_id": "4217",
@@ -180,22 +180,13 @@
         "slot": "BN"
       },
       {
-        "player_id": "5892",
-        "name": "David Montgomery",
-        "position": "RB",
-        "team": "HOU",
-        "status": "Active",
-        "injury": "",
-        "slot": "RB"
-      },
-      {
         "player_id": "6813",
         "name": "Jonathan Taylor",
         "position": "RB",
         "team": "IND",
         "status": "Active",
         "injury": "",
-        "slot": "BN"
+        "slot": "RB"
       },
       {
         "player_id": "7525",
@@ -213,7 +204,7 @@
         "team": "NE",
         "status": "Active",
         "injury": "",
-        "slot": "IR"
+        "slot": "BN"
       },
       {
         "player_id": "9502",
