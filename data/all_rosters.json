@@ -1,10 +1,10 @@
 {
-  "published_at_utc": "2026-12-09T05:59:54+00:00",
+  "published_at_utc": "2026-12-09T10:13:49+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
     "name": "Crushers and Gumbies",
-    "week": 13,
+    "week": 14,
     "roster_positions": [
       "QB",
       "RB",
@@ -33,7 +33,7 @@
         "points_for": 1909.16,
         "points_against": 1502.5
       },
-      "waiver_priority": 10,
+      "waiver_priority": 8,
       "waiver_budget_used": 0
     },
     {
@@ -46,7 +46,7 @@
         "points_for": 1801.78,
         "points_against": 1643.54
       },
-      "waiver_priority": 9,
+      "waiver_priority": 7,
       "waiver_budget_used": 0
     },
     {
@@ -59,7 +59,7 @@
         "points_for": 1802.84,
         "points_against": 1571.88
       },
-      "waiver_priority": 8,
+      "waiver_priority": 10,
       "waiver_budget_used": 0
     },
     {
@@ -72,7 +72,7 @@
         "points_for": 1621.52,
         "points_against": 1531.3
       },
-      "waiver_priority": 7,
+      "waiver_priority": 6,
       "waiver_budget_used": 0
     },
     {
@@ -85,7 +85,7 @@
         "points_for": 1584.22,
         "points_against": 1564.54
       },
-      "waiver_priority": 6,
+      "waiver_priority": 5,
       "waiver_budget_used": 0
     },
     {
@@ -98,7 +98,7 @@
         "points_for": 1684.5,
         "points_against": 1849.42
       },
-      "waiver_priority": 5,
+      "waiver_priority": 4,
       "waiver_budget_used": 0
     },
     {
@@ -111,7 +111,7 @@
         "points_for": 1462.84,
         "points_against": 1484.99
       },
-      "waiver_priority": 4,
+      "waiver_priority": 3,
       "waiver_budget_used": 0
     },
     {
@@ -124,7 +124,7 @@
         "points_for": 1584.5,
         "points_against": 1709.3
       },
-      "waiver_priority": 3,
+      "waiver_priority": 2,
       "waiver_budget_used": 0
     },
     {
@@ -137,7 +137,7 @@
         "points_for": 1391.04,
         "points_against": 1626.88
       },
-      "waiver_priority": 2,
+      "waiver_priority": 9,
       "waiver_budget_used": 0
     },
     {
@@ -159,6 +159,15 @@
       "roster_id": 3,
       "team": "ConnorBassage",
       "players": [
+        {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
         {
           "player_id": "12506",
           "name": "Harold Fannin Jr.",
@@ -292,6 +301,15 @@
       "team": "Bear Down",
       "players": [
         {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -326,15 +344,6 @@
           "status": "Active",
           "injury": "",
           "slot": "FLEX"
-        },
-        {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "position": "TE",
-          "team": "NE",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
         },
         {
           "player_id": "4984",
@@ -424,6 +433,24 @@
       "team": "The Commish",
       "players": [
         {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "11586",
           "name": "Blake Corum",
           "position": "RB",
@@ -451,6 +478,15 @@
           "slot": "WR"
         },
         {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "13294",
           "name": "Makai Lemon",
           "position": "WR",
@@ -469,19 +505,10 @@
           "slot": "BN"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA",
+          "player_id": "5001",
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU",
           "status": "Active",
           "injury": "",
           "slot": "BN"
@@ -523,15 +550,6 @@
           "slot": "FLEX"
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
-          "status": "Active",
-          "injury": "",
-          "slot": "TE"
-        },
-        {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
@@ -548,15 +566,6 @@
           "status": "",
           "injury": "",
           "slot": "DEF"
-        },
-        {
-          "player_id": "KC",
-          "name": "KC D/ST",
-          "position": "DEF",
-          "team": "",
-          "status": "",
-          "injury": "",
-          "slot": "BN"
         }
       ]
     },
@@ -1270,15 +1279,6 @@
           "slot": "QB"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -1360,6 +1360,15 @@
           "slot": "WR"
         },
         {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "9500",
           "name": "Josh Downs",
           "position": "WR",
@@ -1387,13 +1396,13 @@
           "slot": "FLEX"
         },
         {
-          "player_id": "DEN",
-          "name": "DEN D/ST",
+          "player_id": "CHI",
+          "name": "CHI D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
           "injury": "",
-          "slot": "DEF"
+          "slot": "BN"
         }
       ]
     },
