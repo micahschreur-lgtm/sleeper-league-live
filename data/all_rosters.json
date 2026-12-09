@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-09T10:13:49+00:00",
+  "published_at_utc": "2026-12-09T14:11:22+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -448,7 +448,7 @@
           "team": "NO",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "11586",
@@ -466,7 +466,7 @@
           "team": "LV",
           "status": "Active",
           "injury": "Out",
-          "slot": "IR"
+          "slot": "TE"
         },
         {
           "player_id": "11632",
@@ -484,16 +484,7 @@
           "team": "TEN",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "13294",
-          "name": "Makai Lemon",
-          "position": "WR",
-          "team": "PHI",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "13337",
@@ -520,7 +511,7 @@
           "team": "GB",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "7564",
@@ -538,7 +529,7 @@
           "team": "LAR",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "8167",
@@ -1402,7 +1393,7 @@
           "team": "",
           "status": "",
           "injury": "",
-          "slot": "BN"
+          "slot": "DEF"
         }
       ]
     },

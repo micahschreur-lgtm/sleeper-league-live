@@ -1,8 +1,21 @@
 {
-  "published_at_utc": "2026-12-09T10:13:49+00:00",
+  "published_at_utc": "2026-12-09T14:11:22+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
-  "current_week_transactions": [],
+  "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Makai Lemon",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    }
+  ],
   "current_week_matchups": [
     {
       "roster_id": 1,
