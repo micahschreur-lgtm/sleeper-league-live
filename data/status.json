@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-09T21:30:15+00:00",
+  "published_at_utc": "2026-12-10T02:11:56+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "ok": true,
@@ -7,6 +7,6 @@
   "season": "2026",
   "week": 14,
   "team_roster_id": 2,
-  "free_agent_count": 740,
-  "data_fetched_at_utc": "2026-12-09T21:30:13.335Z"
+  "free_agent_count": 742,
+  "data_fetched_at_utc": "2026-12-10T02:11:54.637Z"
 }
