@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-10T02:11:56+00:00",
+  "published_at_utc": "2026-12-10T06:07:31+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -826,7 +826,7 @@
           "team": "BUF",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "TE"
         },
         {
           "player_id": "11583",
@@ -853,7 +853,7 @@
           "team": "CAR",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "12501",
@@ -880,7 +880,7 @@
           "team": "BAL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "7021",
@@ -889,7 +889,7 @@
           "team": "PIT",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "7523",
@@ -916,7 +916,7 @@
           "team": "NYJ",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "RB"
         },
         {
           "player_id": "9221",
@@ -934,7 +934,7 @@
           "team": "GB",
           "status": "Active",
           "injury": "",
-          "slot": "TE"
+          "slot": "BN"
         },
         {
           "player_id": "GB",
