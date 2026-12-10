@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-10T14:17:34+00:00",
+  "published_at_utc": "2026-12-10T17:55:36+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -562,7 +562,7 @@
           "team": "TB",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "RB"
         },
         {
           "player_id": "11783",
@@ -598,7 +598,7 @@
           "team": "NYJ",
           "status": "Active",
           "injury": "",
-          "slot": "IR"
+          "slot": "BN"
         },
         {
           "player_id": "3163",
@@ -646,15 +646,6 @@
           "slot": "WR"
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
           "player_id": "8134",
           "name": "Khalil Shakir",
           "position": "WR",
@@ -670,7 +661,7 @@
           "team": "CIN",
           "status": "Active",
           "injury": "",
-          "slot": "RB"
+          "slot": "FLEX"
         },
         {
           "player_id": "9480",
