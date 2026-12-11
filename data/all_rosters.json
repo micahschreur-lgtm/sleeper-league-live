@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-11T05:59:33+00:00",
+  "published_at_utc": "2026-12-11T10:04:44+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -33,7 +33,7 @@
         "points_for": 1909.16,
         "points_against": 1502.5
       },
-      "waiver_priority": 8,
+      "waiver_priority": 7,
       "waiver_budget_used": 0
     },
     {
@@ -46,7 +46,7 @@
         "points_for": 1801.78,
         "points_against": 1643.54
       },
-      "waiver_priority": 7,
+      "waiver_priority": 6,
       "waiver_budget_used": 0
     },
     {
@@ -59,7 +59,7 @@
         "points_for": 1802.84,
         "points_against": 1571.88
       },
-      "waiver_priority": 10,
+      "waiver_priority": 9,
       "waiver_budget_used": 0
     },
     {
@@ -72,7 +72,7 @@
         "points_for": 1621.52,
         "points_against": 1531.3
       },
-      "waiver_priority": 6,
+      "waiver_priority": 5,
       "waiver_budget_used": 0
     },
     {
@@ -85,7 +85,7 @@
         "points_for": 1584.22,
         "points_against": 1564.54
       },
-      "waiver_priority": 5,
+      "waiver_priority": 10,
       "waiver_budget_used": 0
     },
     {
@@ -137,7 +137,7 @@
         "points_for": 1391.04,
         "points_against": 1626.88
       },
-      "waiver_priority": 9,
+      "waiver_priority": 8,
       "waiver_budget_used": 0
     },
     {
@@ -728,6 +728,15 @@
           "name": "Devaughn Vele",
           "position": "WR",
           "team": "NO",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU",
           "status": "Active",
           "injury": "",
           "slot": "BN"

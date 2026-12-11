@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-11T05:59:33+00:00",
+  "published_at_utc": "2026-12-11T10:04:44+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
@@ -25,6 +25,18 @@
           "roster": "ConnorBassage"
         }
       ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "waiver",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Woody Marks",
+          "roster": "micahwins"
+        }
+      ],
+      "drops": [],
       "waiver_bid": 0
     },
     {
