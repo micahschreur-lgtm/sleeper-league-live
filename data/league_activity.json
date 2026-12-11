@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-10T21:41:40+00:00",
+  "published_at_utc": "2026-12-11T02:06:58+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
@@ -115,7 +115,7 @@
       "roster_id": 3,
       "team": "ConnorBassage",
       "matchup_id": 1,
-      "points": 0
+      "points": 8.4
     },
     {
       "roster_id": 4,
@@ -133,13 +133,13 @@
       "roster_id": 6,
       "team": "Jonasclark",
       "matchup_id": 1,
-      "points": 0
+      "points": 11.3
     },
     {
       "roster_id": 7,
       "team": "Bear Down",
       "matchup_id": 5,
-      "points": 0
+      "points": 10
     },
     {
       "roster_id": 8,
@@ -151,13 +151,13 @@
       "roster_id": 9,
       "team": "jackroze21",
       "matchup_id": 4,
-      "points": 0
+      "points": 3.6
     },
     {
       "roster_id": 10,
       "team": "Melby Sucks ",
       "matchup_id": 3,
-      "points": 0
+      "points": 3
     }
   ]
 }
