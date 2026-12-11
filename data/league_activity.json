@@ -1,8 +1,42 @@
 {
-  "published_at_utc": "2026-12-11T17:53:34+00:00",
+  "published_at_utc": "2026-12-11T21:30:13+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "JAX D/ST",
+          "roster": "Fishsayglubglub"
+        }
+      ],
+      "drops": [
+        {
+          "player": "DET D/ST",
+          "roster": "Fishsayglubglub"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Fernando Mendoza",
+          "roster": "Fishsayglubglub"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Drake Maye",
+          "roster": "Fishsayglubglub"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
