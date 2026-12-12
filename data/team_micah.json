@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-12T05:54:57+00:00",
+  "published_at_utc": "2026-12-12T09:46:03+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -203,7 +203,7 @@
         "position": "WR",
         "team": "PHI",
         "status": "Active",
-        "injury": "Questionable",
+        "injury": "",
         "slot": "FLEX"
       },
       {
