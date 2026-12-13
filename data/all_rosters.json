@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-13T09:58:09+00:00",
+  "published_at_utc": "2026-12-13T13:50:54+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -292,15 +292,6 @@
       "team": "Bear Down",
       "players": [
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -308,6 +299,15 @@
           "status": "Active",
           "injury": "",
           "slot": "TE"
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury": "",
+          "slot": "FLEX"
         },
         {
           "player_id": "13279",
@@ -352,7 +352,7 @@
           "team": "TEN",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "RB"
         },
         {
           "player_id": "6790",
@@ -361,7 +361,7 @@
           "team": "CHI",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "7611",
@@ -424,13 +424,22 @@
       "team": "The Commish",
       "players": [
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "11579",
           "name": "Audric Estime",
           "position": "RB",
           "team": "NO",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "11586",
@@ -439,7 +448,7 @@
           "team": "LAR",
           "status": "Active",
           "injury": "",
-          "slot": "RB"
+          "slot": "FLEX"
         },
         {
           "player_id": "11604",
@@ -460,6 +469,15 @@
           "slot": "WR"
         },
         {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury": "",
+          "slot": "RB"
+        },
+        {
           "player_id": "12522",
           "name": "Cam Ward",
           "position": "QB",
@@ -473,15 +491,6 @@
           "name": "Emmett Johnson",
           "position": "RB",
           "team": "KC",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
           "status": "Active",
           "injury": "",
           "slot": "BN"
@@ -530,15 +539,6 @@
           "status": "Active",
           "injury": "",
           "slot": "RB"
-        },
-        {
-          "player_id": "CIN",
-          "name": "CIN D/ST",
-          "position": "DEF",
-          "team": "",
-          "status": "",
-          "injury": "",
-          "slot": "BN"
         },
         {
           "player_id": "CLE",

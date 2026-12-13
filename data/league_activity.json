@@ -1,8 +1,76 @@
 {
-  "published_at_utc": "2026-12-13T09:58:09+00:00",
+  "published_at_utc": "2026-12-13T13:50:54+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Emanuel Wilson",
+          "roster": "The Commish"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Raheim Sanders",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Dylan Sampson",
+          "roster": "The Commish"
+        }
+      ],
+      "drops": [
+        {
+          "player": "CIN D/ST",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Raheim Sanders",
+          "roster": "The Commish"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Dalton Schultz",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Konata Mumpfield",
+          "roster": "Bear Down"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Sione Vaki",
+          "roster": "Bear Down"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
