@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-13T21:24:21+00:00",
+  "published_at_utc": "2026-12-14T02:11:09+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
@@ -229,49 +229,49 @@
       "roster_id": 1,
       "team": "The Commish",
       "matchup_id": 2,
-      "points": 62.04
+      "points": 115.04
     },
     {
       "roster_id": 2,
       "team": "micahwins",
       "matchup_id": 2,
-      "points": 85.78
+      "points": 114.78
     },
     {
       "roster_id": 3,
       "team": "ConnorBassage",
       "matchup_id": 1,
-      "points": 112.82
+      "points": 142.82
     },
     {
       "roster_id": 4,
       "team": "Team",
       "matchup_id": 3,
-      "points": 97.26
+      "points": 102.26
     },
     {
       "roster_id": 5,
       "team": "Pookie Lover 69",
       "matchup_id": 4,
-      "points": 58.5
+      "points": 73
     },
     {
       "roster_id": 6,
       "team": "Jonasclark",
       "matchup_id": 1,
-      "points": 35.46
+      "points": 103.56
     },
     {
       "roster_id": 7,
       "team": "Bear Down",
       "matchup_id": 5,
-      "points": 97.4
+      "points": 112.58
     },
     {
       "roster_id": 8,
       "team": "Fishsayglubglub",
       "matchup_id": 5,
-      "points": 58.54
+      "points": 90.34
     },
     {
       "roster_id": 9,
@@ -283,7 +283,7 @@
       "roster_id": 10,
       "team": "Melby Sucks ",
       "matchup_id": 3,
-      "points": 104.84
+      "points": 120.54
     }
   ]
 }
