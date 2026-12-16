@@ -1,8 +1,50 @@
 {
-  "published_at_utc": "2026-12-16T13:23:58+00:00",
+  "published_at_utc": "2026-12-16T17:01:58+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
-  "current_week_transactions": [],
+  "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "WAS D/ST",
+          "roster": "Team"
+        }
+      ],
+      "drops": [
+        {
+          "player": "LAC D/ST",
+          "roster": "Team"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Sean Tucker",
+          "roster": "Pookie Lover 69"
+        }
+      ],
+      "drops": [],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Baker Mayfield",
+          "roster": "Pookie Lover 69"
+        }
+      ],
+      "waiver_bid": 0
+    }
+  ],
   "current_week_matchups": [
     {
       "roster_id": 1,

@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-16T13:23:58+00:00",
+  "published_at_utc": "2026-12-16T17:01:58+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -369,7 +369,7 @@
           "position": "RB",
           "team": "CHI",
           "status": "Active",
-          "injury": "Out",
+          "injury": "",
           "slot": "IR"
         },
         {
@@ -570,7 +570,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -588,8 +588,8 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury": "Out",
-          "slot": "IR"
+          "injury": "Questionable",
+          "slot": "BN"
         },
         {
           "player_id": "12526",
@@ -607,7 +607,7 @@
           "team": "NYJ",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "3163",
@@ -661,7 +661,7 @@
           "team": "BUF",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "9224",
@@ -862,7 +862,7 @@
           "team": "CAR",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "12501",
@@ -879,23 +879,14 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury": "Out",
-          "slot": "IR"
+          "injury": "Questionable",
+          "slot": "BN"
         },
         {
           "player_id": "3198",
           "name": "Derrick Henry",
           "position": "RB",
           "team": "BAL",
-          "status": "Active",
-          "injury": "",
-          "slot": "RB"
-        },
-        {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "team": "TB",
           "status": "Active",
           "injury": "",
           "slot": "BN"
@@ -933,14 +924,23 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury": "Out",
-          "slot": "FLEX"
+          "injury": "Questionable",
+          "slot": "RB"
         },
         {
           "player_id": "9229",
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND",
+          "status": "Active",
+          "injury": "",
+          "slot": "QB"
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
           "status": "Active",
           "injury": "",
           "slot": "BN"
@@ -1011,7 +1011,7 @@
           "position": "TE",
           "team": "CAR",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -1047,7 +1047,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1398,7 +1398,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury": "Out",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -1407,7 +1407,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1453,7 +1453,7 @@
           "team": "JAX",
           "status": "Active",
           "injury": "",
-          "slot": "WR"
+          "slot": "BN"
         },
         {
           "player_id": "7543",
@@ -1506,12 +1506,12 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury": "Out",
-          "slot": "BN"
+          "injury": "Questionable",
+          "slot": "WR"
         },
         {
-          "player_id": "LAC",
-          "name": "LAC D/ST",
+          "player_id": "WAS",
+          "name": "WAS D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
