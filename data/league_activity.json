@@ -1,289 +1,68 @@
 {
-  "published_at_utc": "2026-12-16T05:01:36+00:00",
+  "published_at_utc": "2026-12-16T09:18:26+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
-  "current_week_transactions": [
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Shedeur Sanders",
-          "roster": "Bear Down"
-        }
-      ],
-      "drops": [],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Emanuel Wilson",
-          "roster": "The Commish"
-        }
-      ],
-      "drops": [
-        {
-          "player": "Raheim Sanders",
-          "roster": "The Commish"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Dylan Sampson",
-          "roster": "The Commish"
-        }
-      ],
-      "drops": [
-        {
-          "player": "CIN D/ST",
-          "roster": "The Commish"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Raheim Sanders",
-          "roster": "The Commish"
-        }
-      ],
-      "drops": [
-        {
-          "player": "Dalton Schultz",
-          "roster": "The Commish"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Konata Mumpfield",
-          "roster": "Bear Down"
-        }
-      ],
-      "drops": [
-        {
-          "player": "Sione Vaki",
-          "roster": "Bear Down"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "JAX D/ST",
-          "roster": "Fishsayglubglub"
-        }
-      ],
-      "drops": [
-        {
-          "player": "DET D/ST",
-          "roster": "Fishsayglubglub"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Fernando Mendoza",
-          "roster": "Fishsayglubglub"
-        }
-      ],
-      "drops": [
-        {
-          "player": "Drake Maye",
-          "roster": "Fishsayglubglub"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [],
-      "drops": [
-        {
-          "player": "Pat Freiermuth",
-          "roster": "Melby Sucks "
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [],
-      "drops": [
-        {
-          "player": "PIT D/ST",
-          "roster": "ConnorBassage"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "waiver",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "Woody Marks",
-          "roster": "micahwins"
-        }
-      ],
-      "drops": [],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [],
-      "drops": [
-        {
-          "player": "Romeo Doubs",
-          "roster": "micahwins"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "SEA D/ST",
-          "roster": "micahwins"
-        }
-      ],
-      "drops": [
-        {
-          "player": "BUF D/ST",
-          "roster": "micahwins"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [],
-      "drops": [
-        {
-          "player": "David Montgomery",
-          "roster": "micahwins"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [
-        {
-          "player": "CLE D/ST",
-          "roster": "The Commish"
-        }
-      ],
-      "drops": [
-        {
-          "player": "Chris Rodriguez Jr.",
-          "roster": "The Commish"
-        }
-      ],
-      "waiver_bid": 0
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "adds": [],
-      "drops": [
-        {
-          "player": "Makai Lemon",
-          "roster": "The Commish"
-        }
-      ],
-      "waiver_bid": 0
-    }
-  ],
+  "current_week_transactions": [],
   "current_week_matchups": [
     {
       "roster_id": 1,
       "team": "The Commish",
-      "matchup_id": 2,
-      "points": 128.54
+      "matchup_id": 3,
+      "points": 0
     },
     {
       "roster_id": 2,
       "team": "micahwins",
       "matchup_id": 2,
-      "points": 114.78
+      "points": 0
     },
     {
       "roster_id": 3,
       "team": "ConnorBassage",
       "matchup_id": 1,
-      "points": 150.52
+      "points": 0
     },
     {
       "roster_id": 4,
       "team": "Team",
-      "matchup_id": 3,
-      "points": 126.06
+      "matchup_id": 5,
+      "points": 0
     },
     {
       "roster_id": 5,
       "team": "Pookie Lover 69",
-      "matchup_id": 4,
-      "points": 108.4
+      "matchup_id": 3,
+      "points": 0
     },
     {
       "roster_id": 6,
       "team": "Jonasclark",
-      "matchup_id": 1,
-      "points": 132.96
+      "matchup_id": 4,
+      "points": 0
     },
     {
       "roster_id": 7,
       "team": "Bear Down",
-      "matchup_id": 5,
-      "points": 143.24
+      "matchup_id": 4,
+      "points": 0
     },
     {
       "roster_id": 8,
       "team": "Fishsayglubglub",
-      "matchup_id": 5,
-      "points": 117.24
+      "matchup_id": 1,
+      "points": 0
     },
     {
       "roster_id": 9,
       "team": "jackroze21",
-      "matchup_id": 4,
-      "points": 112.64
+      "matchup_id": 5,
+      "points": 0
     },
     {
       "roster_id": 10,
       "team": "Melby Sucks ",
-      "matchup_id": 3,
-      "points": 139.74
+      "matchup_id": 2,
+      "points": 0
     }
   ]
 }
