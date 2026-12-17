@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-17T17:00:29+00:00",
+  "published_at_utc": "2026-12-17T20:58:09+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -174,7 +174,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -192,7 +192,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -210,7 +210,7 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -360,7 +360,7 @@
           "position": "RB",
           "team": "TEN",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -456,7 +456,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -528,7 +528,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -537,7 +537,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -642,7 +642,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -810,7 +810,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1125,7 +1125,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1320,7 +1320,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -1365,7 +1365,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1479,7 +1479,7 @@
           "position": "RB",
           "team": "DAL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
