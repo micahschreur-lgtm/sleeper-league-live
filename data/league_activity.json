@@ -1,8 +1,25 @@
 {
-  "published_at_utc": "2026-12-17T01:25:20+00:00",
+  "published_at_utc": "2026-12-17T05:04:50+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "KC D/ST",
+          "roster": "ConnorBassage"
+        }
+      ],
+      "drops": [
+        {
+          "player": "PHI D/ST",
+          "roster": "ConnorBassage"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",

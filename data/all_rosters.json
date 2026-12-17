@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-17T01:25:20+00:00",
+  "published_at_utc": "2026-12-17T05:04:50+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -175,7 +175,7 @@
           "team": "CLE",
           "status": "Active",
           "injury": "",
-          "slot": "TE"
+          "slot": "BN"
         },
         {
           "player_id": "4046",
@@ -211,7 +211,7 @@
           "team": "DAL",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "6794",
@@ -247,7 +247,7 @@
           "team": "ARI",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "TE"
         },
         {
           "player_id": "8131",
@@ -274,11 +274,11 @@
           "team": "MIN",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
-          "player_id": "PHI",
-          "name": "PHI D/ST",
+          "player_id": "KC",
+          "name": "KC D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
@@ -862,7 +862,7 @@
           "team": "CAR",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "12501",
@@ -943,7 +943,7 @@
           "team": "TB",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "GB",
