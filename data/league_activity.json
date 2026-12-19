@@ -1,8 +1,42 @@
 {
-  "published_at_utc": "2026-12-19T01:24:49+00:00",
+  "published_at_utc": "2026-12-19T04:57:24+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Ted Hurst III",
+          "roster": "micahwins"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Tank Dell",
+          "roster": "micahwins"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Konata Mumpfield",
+          "roster": "micahwins"
+        }
+      ],
+      "drops": [
+        {
+          "player": "Devaughn Vele",
+          "roster": "micahwins"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
