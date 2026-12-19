@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-19T13:09:48+00:00",
+  "published_at_utc": "2026-12-19T16:55:37+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -184,7 +184,7 @@
           "team": "KC",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "5850",
@@ -202,7 +202,7 @@
           "team": "CIN",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "6786",
@@ -1240,7 +1240,7 @@
           "team": "MIN",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "12517",
@@ -1258,7 +1258,7 @@
           "team": "WAS",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "RB"
         },
         {
           "player_id": "12534",
@@ -1267,7 +1267,7 @@
           "team": "CHI",
           "status": "Active",
           "injury": "",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "13287",
@@ -1330,7 +1330,7 @@
           "team": "CAR",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "9500",
@@ -1360,13 +1360,13 @@
           "slot": "FLEX"
         },
         {
-          "player_id": "CHI",
-          "name": "CHI D/ST",
+          "player_id": "NYJ",
+          "name": "NYJ D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
           "injury": "",
-          "slot": "DEF"
+          "slot": "BN"
         }
       ]
     },
