@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-18T20:56:03+00:00",
+  "published_at_utc": "2026-12-19T01:24:49+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -174,7 +174,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -183,7 +183,7 @@
           "position": "QB",
           "team": "KC",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "QB"
         },
         {
@@ -192,7 +192,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -351,7 +351,7 @@
           "position": "RB",
           "team": "TEN",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -369,7 +369,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -438,7 +438,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "TE"
         },
         {
@@ -519,7 +519,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -528,7 +528,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "WR"
         },
         {
@@ -537,7 +537,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -561,7 +561,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "BN"
         },
         {
@@ -801,7 +801,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -915,7 +915,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -958,7 +958,7 @@
           "team": "DEN",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "11624",
@@ -976,7 +976,7 @@
           "team": "NYG",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "12514",
@@ -995,15 +995,6 @@
           "status": "Active",
           "injury": "",
           "slot": "FLEX"
-        },
-        {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury": "Questionable",
-          "slot": "TE"
         },
         {
           "player_id": "4199",
@@ -1038,8 +1029,17 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "BN"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury": "",
+          "slot": "TE"
         },
         {
           "player_id": "8228",
@@ -1066,7 +1066,7 @@
           "team": "MIN",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "9758",
@@ -1075,7 +1075,7 @@
           "team": "HOU",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "SF",
@@ -1116,7 +1116,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -1170,7 +1170,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "WR"
         },
         {
@@ -1311,7 +1311,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "TE"
         },
         {
@@ -1356,7 +1356,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -1398,7 +1398,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "FLEX"
         },
         {
@@ -1497,7 +1497,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "WR"
         },
         {

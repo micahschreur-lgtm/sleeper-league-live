@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-18T20:56:03+00:00",
+  "published_at_utc": "2026-12-19T01:24:49+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -212,7 +212,7 @@
         "position": "WR",
         "team": "HOU",
         "status": "Active",
-        "injury": "Questionable",
+        "injury": "",
         "slot": "BN"
       },
       {
