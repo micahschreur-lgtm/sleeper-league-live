@@ -1,21 +1,10 @@
 {
-  "published_at_utc": "2026-12-19T20:52:40+00:00",
+  "published_at_utc": "2026-12-20T01:20:00+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "sort_order": "Sleeper trending adds (24h), then Sleeper search rank. NOT a fantasy projection.",
   "total_unrostered_count": 745,
   "available_players": [
-    {
-      "player_id": "12500",
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "team": "JAX",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 74988,
-      "sleeper_search_rank": 532
-    },
     {
       "player_id": "11435",
       "name": "Emanuel Wilson",
@@ -24,8 +13,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 68076,
+      "trending_adds_24h": 111294,
       "sleeper_search_rank": 161
+    },
+    {
+      "player_id": "12500",
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "team": "JAX",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 69408,
+      "sleeper_search_rank": 532
     },
     {
       "player_id": "8111",
@@ -35,7 +35,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 43572,
+      "trending_adds_24h": 45312,
       "sleeper_search_rank": 148
     },
     {
@@ -46,7 +46,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 38768,
+      "trending_adds_24h": 44168,
       "sleeper_search_rank": 227
     },
     {
@@ -57,7 +57,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 34984,
+      "trending_adds_24h": 33640,
       "sleeper_search_rank": 375
     },
     {
@@ -68,30 +68,8 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 21618,
+      "trending_adds_24h": 23058,
       "sleeper_search_rank": 652
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 17568,
-      "sleeper_search_rank": 686
-    },
-    {
-      "player_id": "11237",
-      "name": "Jacob Saylors",
-      "position": "RB",
-      "team": "DET",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 16015,
-      "sleeper_search_rank": 644
     },
     {
       "player_id": "13296",
@@ -101,8 +79,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 15760,
+      "trending_adds_24h": 20832,
       "sleeper_search_rank": 199
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 20040,
+      "sleeper_search_rank": 686
     },
     {
       "player_id": "11762",
@@ -112,7 +101,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14770,
+      "trending_adds_24h": 16793,
       "sleeper_search_rank": 573
     },
     {
@@ -123,8 +112,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14508,
+      "trending_adds_24h": 13815,
       "sleeper_search_rank": 220
+    },
+    {
+      "player_id": "11237",
+      "name": "Jacob Saylors",
+      "position": "RB",
+      "team": "DET",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 13775,
+      "sleeper_search_rank": 644
     },
     {
       "player_id": "11648",
@@ -134,41 +134,8 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 13344,
+      "trending_adds_24h": 13262,
       "sleeper_search_rank": 591
-    },
-    {
-      "player_id": "4144",
-      "name": "Jonnu Smith",
-      "position": "TE",
-      "team": "GB",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 11599,
-      "sleeper_search_rank": 695
-    },
-    {
-      "player_id": "9754",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 9471,
-      "sleeper_search_rank": 104
-    },
-    {
-      "player_id": "NYG",
-      "name": "NYG D/ST",
-      "position": "DEF",
-      "team": "NYG",
-      "status": "",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 9240,
-      "sleeper_search_rank": null
     },
     {
       "player_id": "8161",
@@ -178,8 +145,30 @@
       "status": "Inactive",
       "injury": "IR",
       "slot": "FA",
-      "trending_adds_24h": 9191,
+      "trending_adds_24h": 12096,
       "sleeper_search_rank": 122
+    },
+    {
+      "player_id": "NYG",
+      "name": "NYG D/ST",
+      "position": "DEF",
+      "team": "NYG",
+      "status": "",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 11812,
+      "sleeper_search_rank": null
+    },
+    {
+      "player_id": "4144",
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 11410,
+      "sleeper_search_rank": 695
     },
     {
       "player_id": "NO",
@@ -189,41 +178,19 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 8900,
+      "trending_adds_24h": 9430,
       "sleeper_search_rank": null
     },
     {
-      "player_id": "10213",
-      "name": "Tre Tucker",
+      "player_id": "9754",
+      "name": "Quentin Johnston",
       "position": "WR",
-      "team": "LV",
+      "team": "LAC",
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 7284,
-      "sleeper_search_rank": 184
-    },
-    {
-      "player_id": "4943",
-      "name": "Sam Darnold",
-      "position": "QB",
-      "team": "SEA",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 6552,
-      "sleeper_search_rank": 92
-    },
-    {
-      "player_id": "10218",
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "team": "HOU",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 6279,
-      "sleeper_search_rank": 679
+      "trending_adds_24h": 8645,
+      "sleeper_search_rank": 104
     },
     {
       "player_id": "3155",
@@ -233,19 +200,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 6140,
+      "trending_adds_24h": 8265,
       "sleeper_search_rank": 674
     },
     {
-      "player_id": "11625",
-      "name": "Adonai Mitchell",
+      "player_id": "10213",
+      "name": "Tre Tucker",
       "position": "WR",
-      "team": "NYJ",
+      "team": "LV",
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 5760,
-      "sleeper_search_rank": 162
+      "trending_adds_24h": 7746,
+      "sleeper_search_rank": 184
     },
     {
       "player_id": "PIT",
@@ -255,8 +222,63 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 5160,
+      "trending_adds_24h": 7200,
       "sleeper_search_rank": null
+    },
+    {
+      "player_id": "10218",
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 6062,
+      "sleeper_search_rank": 679
+    },
+    {
+      "player_id": "8154",
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
+      "team": "ATL",
+      "status": "Inactive",
+      "injury": "IR",
+      "slot": "FA",
+      "trending_adds_24h": 5892,
+      "sleeper_search_rank": 80
+    },
+    {
+      "player_id": "11625",
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 5720,
+      "sleeper_search_rank": 162
+    },
+    {
+      "player_id": "4943",
+      "name": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 5472,
+      "sleeper_search_rank": 92
+    },
+    {
+      "player_id": "9225",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 5467,
+      "sleeper_search_rank": 147
     },
     {
       "player_id": "6865",
@@ -266,8 +288,41 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 4836,
+      "trending_adds_24h": 5100,
       "sleeper_search_rank": 136
+    },
+    {
+      "player_id": "829",
+      "name": "Andy Dalton",
+      "position": "QB",
+      "team": "ATL",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 4618,
+      "sleeper_search_rank": 657
+    },
+    {
+      "player_id": "BAL",
+      "name": "BAL D/ST",
+      "position": "DEF",
+      "team": "BAL",
+      "status": "",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 4605,
+      "sleeper_search_rank": null
+    },
+    {
+      "player_id": "DET",
+      "name": "DET D/ST",
+      "position": "DEF",
+      "team": "DET",
+      "status": "",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 4527,
+      "sleeper_search_rank": null
     },
     {
       "player_id": "11655",
@@ -277,7 +332,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 4514,
+      "trending_adds_24h": 4406,
       "sleeper_search_rank": 110
     },
     {
@@ -288,30 +343,8 @@
       "status": "Active",
       "injury": "Questionable",
       "slot": "FA",
-      "trending_adds_24h": 4246,
+      "trending_adds_24h": 4211,
       "sleeper_search_rank": 156
-    },
-    {
-      "player_id": "DET",
-      "name": "DET D/ST",
-      "position": "DEF",
-      "team": "DET",
-      "status": "",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 4221,
-      "sleeper_search_rank": null
-    },
-    {
-      "player_id": "829",
-      "name": "Andy Dalton",
-      "position": "QB",
-      "team": "ATL",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 4200,
-      "sleeper_search_rank": 657
     },
     {
       "player_id": "12502",
@@ -321,30 +354,8 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 4186,
+      "trending_adds_24h": 4193,
       "sleeper_search_rank": 153
-    },
-    {
-      "player_id": "8154",
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "team": "ATL",
-      "status": "Inactive",
-      "injury": "IR",
-      "slot": "FA",
-      "trending_adds_24h": 4080,
-      "sleeper_search_rank": 80
-    },
-    {
-      "player_id": "BAL",
-      "name": "BAL D/ST",
-      "position": "DEF",
-      "team": "BAL",
-      "status": "",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 3837,
-      "sleeper_search_rank": null
     },
     {
       "player_id": "8110",
@@ -354,7 +365,7 @@
       "status": "Active",
       "injury": "Questionable",
       "slot": "FA",
-      "trending_adds_24h": 3595,
+      "trending_adds_24h": 3830,
       "sleeper_search_rank": 97
     },
     {
@@ -365,7 +376,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 3563,
+      "trending_adds_24h": 3794,
       "sleeper_search_rank": 209
     },
     {
@@ -376,41 +387,8 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 3352,
+      "trending_adds_24h": 3672,
       "sleeper_search_rank": 641
-    },
-    {
-      "player_id": "12499",
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 2868,
-      "sleeper_search_rank": 185
-    },
-    {
-      "player_id": "12482",
-      "name": "Savion Williams",
-      "position": "WR",
-      "team": "GB",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 2751,
-      "sleeper_search_rank": 679
-    },
-    {
-      "player_id": "12498",
-      "name": "Mason Taylor",
-      "position": "TE",
-      "team": "NYJ",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 2660,
-      "sleeper_search_rank": 138
     },
     {
       "player_id": "13322",
@@ -420,30 +398,52 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 2653,
+      "trending_adds_24h": 3479,
       "sleeper_search_rank": 630
     },
     {
-      "player_id": "12491",
-      "name": "Corey Kiner",
-      "position": "RB",
-      "team": "NE",
+      "player_id": "11557",
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 2436,
-      "sleeper_search_rank": 487
+      "trending_adds_24h": 3076,
+      "sleeper_search_rank": 503
     },
     {
-      "player_id": "NE",
-      "name": "NE D/ST",
-      "position": "DEF",
-      "team": "NE",
-      "status": "",
+      "player_id": "12499",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 2373,
-      "sleeper_search_rank": null
+      "trending_adds_24h": 3064,
+      "sleeper_search_rank": 185
+    },
+    {
+      "player_id": "12498",
+      "name": "Mason Taylor",
+      "position": "TE",
+      "team": "NYJ",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 2995,
+      "sleeper_search_rank": 138
+    },
+    {
+      "player_id": "12482",
+      "name": "Savion Williams",
+      "position": "WR",
+      "team": "GB",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 2877,
+      "sleeper_search_rank": 679
     },
     {
       "player_id": "9493",
@@ -1000,17 +1000,6 @@
       "name": "Ja'Kobi Lane",
       "position": "WR",
       "team": "BAL",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 0,
-      "sleeper_search_rank": 147
-    },
-    {
-      "player_id": "9225",
-      "name": "Tank Bigsby",
-      "position": "RB",
-      "team": "PHI",
       "status": "Active",
       "injury": "",
       "slot": "FA",
@@ -1654,6 +1643,17 @@
       "slot": "FA",
       "trending_adds_24h": 0,
       "sleeper_search_rank": 241
+    },
+    {
+      "player_id": "11617",
+      "name": "Malachi Corley",
+      "position": "WR",
+      "team": "CLE",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 0,
+      "sleeper_search_rank": 242
     }
   ]
 }
