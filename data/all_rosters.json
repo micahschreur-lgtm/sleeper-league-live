@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-20T01:20:00+00:00",
+  "published_at_utc": "2026-12-20T04:58:01+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -369,7 +369,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -537,7 +537,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "RB"
         },
         {
@@ -801,7 +801,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1099,7 +1099,7 @@
           "team": "DET",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "12489",
@@ -1117,7 +1117,7 @@
           "team": "JAX",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "12507",
@@ -1135,7 +1135,7 @@
           "team": "LV",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "13298",
@@ -1144,7 +1144,7 @@
           "team": "CLE",
           "status": "Active",
           "injury": "",
-          "slot": "WR"
+          "slot": "BN"
         },
         {
           "player_id": "1466",
@@ -1189,7 +1189,7 @@
           "team": "DAL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "4035",
@@ -1207,7 +1207,7 @@
           "team": "DAL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "WR"
         },
         {
           "player_id": "8138",
@@ -1416,7 +1416,7 @@
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury": "",
+          "injury": "Out",
           "slot": "BN"
         },
         {
