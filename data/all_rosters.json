@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-22T21:01:01+00:00",
+  "published_at_utc": "2026-12-23T01:29:49+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -451,36 +451,9 @@
           "slot": "FLEX"
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
           "player_id": "12522",
           "name": "Cam Ward",
           "position": "QB",
-          "team": "TEN",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
-          "position": "RB",
           "team": "TEN",
           "status": "Active",
           "injury": "",
@@ -1384,15 +1357,6 @@
           "slot": "QB"
         },
         {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "team": "GB",
-          "status": "Active",
-          "injury": "Out",
-          "slot": "BN"
-        },
-        {
           "player_id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
@@ -1417,7 +1381,7 @@
           "team": "PHI",
           "status": "Active",
           "injury": "Out",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "4993",
@@ -1480,15 +1444,6 @@
           "team": "ATL",
           "status": "Active",
           "injury": "Out",
-          "slot": "FLEX"
-        },
-        {
-          "player_id": "8126",
-          "name": "Wan'Dale Robinson",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Inactive",
-          "injury": "IR",
           "slot": "IR"
         },
         {
@@ -1499,15 +1454,6 @@
           "status": "Active",
           "injury": "",
           "slot": "WR"
-        },
-        {
-          "player_id": "WAS",
-          "name": "WAS D/ST",
-          "position": "DEF",
-          "team": "",
-          "status": "",
-          "injury": "",
-          "slot": "DEF"
         }
       ]
     }

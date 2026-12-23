@@ -1,8 +1,80 @@
 {
-  "published_at_utc": "2026-12-22T21:01:01+00:00",
+  "published_at_utc": "2026-12-23T01:29:49+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Wan'Dale Robinson",
+          "roster": "Team"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "MarShawn Lloyd",
+          "roster": "Team"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "WAS D/ST",
+          "roster": "Team"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Josh Williams",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Nicholas Singleton",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Dylan Sampson",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
