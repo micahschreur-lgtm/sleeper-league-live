@@ -1,10 +1,10 @@
 {
-  "published_at_utc": "2026-12-23T05:12:27+00:00",
+  "published_at_utc": "2026-12-23T09:09:27+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
     "name": "Crushers and Gumbies",
-    "week": 15,
+    "week": 16,
     "roster_positions": [
       "QB",
       "RB",
@@ -33,7 +33,7 @@
         "points_for": 2059.68,
         "points_against": 1635.46
       },
-      "waiver_priority": 7,
+      "waiver_priority": 4,
       "waiver_budget_used": 0
     },
     {
@@ -46,7 +46,7 @@
         "points_for": 1945.02,
         "points_against": 1760.78
       },
-      "waiver_priority": 9,
+      "waiver_priority": 5,
       "waiver_budget_used": 0
     },
     {
@@ -59,7 +59,7 @@
         "points_for": 1931.38,
         "points_against": 1686.66
       },
-      "waiver_priority": 8,
+      "waiver_priority": 10,
       "waiver_budget_used": 0
     },
     {
@@ -72,7 +72,7 @@
         "points_for": 1761.26,
         "points_against": 1657.36
       },
-      "waiver_priority": 6,
+      "waiver_priority": 3,
       "waiver_budget_used": 0
     },
     {
@@ -85,7 +85,7 @@
         "points_for": 1699,
         "points_against": 1693.08
       },
-      "waiver_priority": 5,
+      "waiver_priority": 9,
       "waiver_budget_used": 0
     },
     {
@@ -98,7 +98,7 @@
         "points_for": 1792.9,
         "points_against": 1962.06
       },
-      "waiver_priority": 10,
+      "waiver_priority": 6,
       "waiver_budget_used": 0
     },
     {
@@ -111,7 +111,7 @@
         "points_for": 1595.8,
         "points_against": 1635.52
       },
-      "waiver_priority": 4,
+      "waiver_priority": 8,
       "waiver_budget_used": 0
     },
     {
@@ -124,7 +124,7 @@
         "points_for": 1701.74,
         "points_against": 1852.54
       },
-      "waiver_priority": 3,
+      "waiver_priority": 2,
       "waiver_budget_used": 0
     },
     {
@@ -137,7 +137,7 @@
         "points_for": 1503.68,
         "points_against": 1735.28
       },
-      "waiver_priority": 2,
+      "waiver_priority": 1,
       "waiver_budget_used": 0
     },
     {
@@ -150,7 +150,7 @@
         "points_for": 1577.78,
         "points_against": 1949.5
       },
-      "waiver_priority": 1,
+      "waiver_priority": 7,
       "waiver_budget_used": 0
     }
   ],
@@ -201,7 +201,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "QB"
         },
         {
@@ -306,7 +306,7 @@
           "position": "TE",
           "team": "IND",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "TE"
         },
         {
@@ -315,7 +315,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -424,6 +424,15 @@
       "team": "The Commish",
       "players": [
         {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "11586",
           "name": "Blake Corum",
           "position": "RB",
@@ -460,6 +469,15 @@
           "slot": "BN"
         },
         {
+          "player_id": "12535",
+          "name": "Isaac TeSlaa",
+          "position": "WR",
+          "team": "DET",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -476,6 +494,15 @@
           "status": "Active",
           "injury": "",
           "slot": "QB"
+        },
+        {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "JAX",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
         },
         {
           "player_id": "7564",
@@ -501,7 +528,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -510,7 +537,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -534,7 +561,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -543,7 +570,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -606,7 +633,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -670,6 +697,15 @@
           "slot": "BN"
         },
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
           "player_id": "11560",
           "name": "Caleb Williams",
           "position": "QB",
@@ -724,15 +760,6 @@
           "slot": "WR"
         },
         {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB",
-          "status": "Active",
-          "injury": "",
-          "slot": "BN"
-        },
-        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
@@ -774,7 +801,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -975,7 +1002,7 @@
           "position": "RB",
           "team": "MIN",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "RB"
         },
         {
@@ -1002,17 +1029,8 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury": "Out",
-          "slot": "BN"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
           "injury": "",
-          "slot": "TE"
+          "slot": "BN"
         },
         {
           "player_id": "8228",
@@ -1022,6 +1040,15 @@
           "status": "Active",
           "injury": "",
           "slot": "RB"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
         },
         {
           "player_id": "9488",
@@ -1143,7 +1170,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -1152,7 +1179,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1221,7 +1248,7 @@
           "position": "TE",
           "team": "CHI",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1230,7 +1257,7 @@
           "position": "RB",
           "team": "WAS",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -1353,7 +1380,7 @@
           "position": "QB",
           "team": "WAS",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "QB"
         },
         {
@@ -1362,7 +1389,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1375,12 +1402,21 @@
           "slot": "BN"
         },
         {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Active",
+          "injury": "Questionable",
+          "slot": "BN"
+        },
+        {
           "player_id": "4866",
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -1425,7 +1461,7 @@
           "position": "WR",
           "team": "DET",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -1443,7 +1479,7 @@
           "position": "WR",
           "team": "ATL",
           "status": "Active",
-          "injury": "Out",
+          "injury": "Questionable",
           "slot": "IR"
         },
         {

@@ -1,12 +1,12 @@
 {
-  "published_at_utc": "2026-12-23T05:12:27+00:00",
+  "published_at_utc": "2026-12-23T09:09:27+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
     "name": "Crushers and Gumbies",
     "league_id": "1387638477616607232",
     "season": "2026",
-    "week": 15,
+    "week": 16,
     "status": "post_season",
     "scoring_settings": {
       "sack": 1,
@@ -95,7 +95,7 @@
       "points_for": 1699,
       "points_against": 1693.08
     },
-    "waiver_priority": 5,
+    "waiver_priority": 9,
     "waiver_budget_used": 0,
     "players": [
       {
@@ -103,6 +103,15 @@
         "name": "Rashee Rice",
         "position": "WR",
         "team": "KC",
+        "status": "Active",
+        "injury": "",
+        "slot": "BN"
+      },
+      {
+        "player_id": "11435",
+        "name": "Emanuel Wilson",
+        "position": "RB",
+        "team": "SEA",
         "status": "Active",
         "injury": "",
         "slot": "BN"
@@ -162,15 +171,6 @@
         "slot": "WR"
       },
       {
-        "player_id": "13317",
-        "name": "Ted Hurst III",
-        "position": "WR",
-        "team": "TB",
-        "status": "Active",
-        "injury": "",
-        "slot": "BN"
-      },
-      {
         "player_id": "13414",
         "name": "Kaelon Black",
         "position": "RB",
@@ -212,7 +212,7 @@
         "position": "WR",
         "team": "PHI",
         "status": "Active",
-        "injury": "Questionable",
+        "injury": "",
         "slot": "FLEX"
       },
       {
