@@ -1,8 +1,25 @@
 {
-  "published_at_utc": "2026-12-25T05:16:24+00:00",
+  "published_at_utc": "2026-12-25T09:06:28+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "NO D/ST",
+          "roster": "The Commish"
+        }
+      ],
+      "drops": [
+        {
+          "player": "CLE D/ST",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
