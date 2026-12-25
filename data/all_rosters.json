@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-25T16:58:56+00:00",
+  "published_at_utc": "2026-12-25T20:56:50+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -473,6 +473,15 @@
           "name": "Emmett Johnson",
           "position": "RB",
           "team": "KC",
+          "status": "Active",
+          "injury": "",
+          "slot": "BN"
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
           "status": "Active",
           "injury": "",
           "slot": "BN"

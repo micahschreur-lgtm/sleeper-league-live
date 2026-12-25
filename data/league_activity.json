@@ -1,8 +1,20 @@
 {
-  "published_at_utc": "2026-12-25T16:58:56+00:00",
+  "published_at_utc": "2026-12-25T20:56:50+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [
+        {
+          "player": "Harrison Wallace III",
+          "roster": "The Commish"
+        }
+      ],
+      "drops": [],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
@@ -84,19 +96,19 @@
       "roster_id": 1,
       "team": "The Commish",
       "matchup_id": 2,
-      "points": 0
+      "points": 16.68
     },
     {
       "roster_id": 2,
       "team": "micahwins",
       "matchup_id": 1,
-      "points": 7.4
+      "points": 29.8
     },
     {
       "roster_id": 3,
       "team": "ConnorBassage",
       "matchup_id": 3,
-      "points": 0
+      "points": 5.6
     },
     {
       "roster_id": 4,
@@ -108,7 +120,7 @@
       "roster_id": 5,
       "team": "Pookie Lover 69",
       "matchup_id": 4,
-      "points": 0
+      "points": 22.5
     },
     {
       "roster_id": 6,
@@ -120,7 +132,7 @@
       "roster_id": 7,
       "team": "Bear Down",
       "matchup_id": 4,
-      "points": 0
+      "points": 22
     },
     {
       "roster_id": 8,
