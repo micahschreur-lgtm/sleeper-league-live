@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-25T09:06:28+00:00",
+  "published_at_utc": "2026-12-25T13:16:23+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -192,7 +192,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -201,7 +201,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "QB"
         },
         {
@@ -324,7 +324,7 @@
           "position": "WR",
           "team": "NO",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -438,7 +438,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "TE"
         },
         {
@@ -537,7 +537,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "WR"
         },
         {
@@ -546,7 +546,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "IR"
         },
         {
@@ -747,7 +747,7 @@
           "position": "RB",
           "team": "HOU",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -861,7 +861,7 @@
           "position": "WR",
           "team": "CAR",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1011,7 +1011,7 @@
           "position": "RB",
           "team": "MIN",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "RB"
         },
         {
@@ -1188,7 +1188,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -1283,8 +1283,8 @@
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI",
-          "status": "Inactive",
-          "injury": "IR",
+          "status": "Active",
+          "injury": "Questionable",
           "slot": "IR"
         },
         {
@@ -1416,7 +1416,7 @@
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
