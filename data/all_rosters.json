@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-26T13:12:48+00:00",
+  "published_at_utc": "2026-12-26T16:55:26+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -315,8 +315,8 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury": "Questionable",
-          "slot": "WR"
+          "injury": "Out",
+          "slot": "BN"
         },
         {
           "player_id": "13281",
@@ -325,7 +325,7 @@
           "team": "NO",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "WR"
         },
         {
           "player_id": "13345",
@@ -484,7 +484,7 @@
           "team": "ARI",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "6804",
@@ -502,7 +502,7 @@
           "team": "JAX",
           "status": "Active",
           "injury": "",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "7564",
@@ -529,7 +529,7 @@
           "team": "ATL",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "RB"
         },
         {
           "player_id": "8167",
@@ -570,7 +570,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury": "Doubtful",
+          "injury": "Out",
           "slot": "BN"
         },
         {
@@ -579,7 +579,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -834,7 +834,7 @@
           "position": "TE",
           "team": "BUF",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "TE"
         },
         {
@@ -1029,7 +1029,7 @@
           "position": "WR",
           "team": "BUF",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -1125,7 +1125,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -1152,7 +1152,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "BN"
         },
         {
@@ -1179,7 +1179,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "WR"
         },
         {
@@ -1275,7 +1275,7 @@
           "position": "RB",
           "team": "CHI",
           "status": "Active",
-          "injury": "",
+          "injury": "Out",
           "slot": "BN"
         },
         {
@@ -1284,7 +1284,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "IR"
         },
         {
@@ -1302,7 +1302,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "BN"
         },
         {
@@ -1320,7 +1320,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "TE"
         },
         {
@@ -1356,7 +1356,7 @@
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "RB"
         },
         {
@@ -1398,7 +1398,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "",
           "slot": "FLEX"
         },
         {
@@ -1488,7 +1488,7 @@
           "position": "WR",
           "team": "ATL",
           "status": "Active",
-          "injury": "Questionable",
+          "injury": "Out",
           "slot": "IR"
         },
         {
