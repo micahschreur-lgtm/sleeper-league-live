@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-25T20:56:50+00:00",
+  "published_at_utc": "2026-12-26T01:26:41+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -466,7 +466,7 @@
           "team": "DET",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "13337",
@@ -529,7 +529,7 @@
           "team": "ATL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "8167",
