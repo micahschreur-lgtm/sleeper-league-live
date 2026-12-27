@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-27T16:55:49+00:00",
+  "published_at_utc": "2026-12-27T20:54:47+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -1228,8 +1228,8 @@
           "slot": "RB"
         },
         {
-          "player_id": "JAX",
-          "name": "JAX D/ST",
+          "player_id": "DET",
+          "name": "DET D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
