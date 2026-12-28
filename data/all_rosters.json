@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-28T13:31:38+00:00",
+  "published_at_utc": "2026-12-28T17:11:54+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -210,7 +210,7 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "FLEX"
         },
         {
@@ -378,7 +378,7 @@
           "position": "WR",
           "team": "NYJ",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "WR"
         },
         {
@@ -879,7 +879,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury": "",
+          "injury": "Questionable",
           "slot": "BN"
         },
         {
@@ -1407,7 +1407,7 @@
           "position": "QB",
           "team": "NYJ",
           "status": "Active",
-          "injury": "",
+          "injury": "Out",
           "slot": "BN"
         },
         {
