@@ -1,8 +1,20 @@
 {
-  "published_at_utc": "2026-12-28T20:59:39+00:00",
+  "published_at_utc": "2026-12-29T02:09:19+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "adds": [],
+      "drops": [
+        {
+          "player": "Isaac TeSlaa",
+          "roster": "The Commish"
+        }
+      ],
+      "waiver_bid": 0
+    },
     {
       "type": "free_agent",
       "status": "complete",
@@ -113,7 +125,7 @@
       "roster_id": 1,
       "team": "The Commish",
       "matchup_id": 2,
-      "points": 101.96
+      "points": 103.96
     },
     {
       "roster_id": 2,
@@ -131,19 +143,19 @@
       "roster_id": 4,
       "team": "Team",
       "matchup_id": null,
-      "points": 40.52
+      "points": 46.52
     },
     {
       "roster_id": 5,
       "team": "Pookie Lover 69",
       "matchup_id": 4,
-      "points": 119.02
+      "points": 130.12
     },
     {
       "roster_id": 6,
       "team": "Jonasclark",
       "matchup_id": 2,
-      "points": 114.44
+      "points": 116.94
     },
     {
       "roster_id": 7,
@@ -155,19 +167,19 @@
       "roster_id": 8,
       "team": "Fishsayglubglub",
       "matchup_id": 1,
-      "points": 108.28
+      "points": 119.28
     },
     {
       "roster_id": 9,
       "team": "jackroze21",
       "matchup_id": null,
-      "points": 83.08
+      "points": 91.18
     },
     {
       "roster_id": 10,
       "team": "Melby Sucks ",
       "matchup_id": 3,
-      "points": 104.4
+      "points": 112.92
     }
   ]
 }
