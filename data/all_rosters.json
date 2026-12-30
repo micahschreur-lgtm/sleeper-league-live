@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-30T17:04:56+00:00",
+  "published_at_utc": "2026-12-30T21:00:40+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -1180,7 +1180,7 @@
           "team": "WAS",
           "status": "Active",
           "injury": "",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "3294",
@@ -1192,13 +1192,13 @@
           "slot": "QB"
         },
         {
-          "player_id": "4035",
-          "name": "Alvin Kamara",
+          "player_id": "5995",
+          "name": "Justice Hill",
           "position": "RB",
-          "team": "NO",
+          "team": "BAL",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "8137",
@@ -1219,8 +1219,8 @@
           "slot": "RB"
         },
         {
-          "player_id": "DET",
-          "name": "DET D/ST",
+          "player_id": "BUF",
+          "name": "BUF D/ST",
           "position": "DEF",
           "team": "",
           "status": "",
