@@ -1,10 +1,10 @@
 {
-  "published_at_utc": "2026-12-30T05:17:18+00:00",
+  "published_at_utc": "2026-12-30T09:09:39+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
     "name": "Crushers and Gumbies",
-    "week": 16,
+    "week": 17,
     "roster_positions": [
       "QB",
       "RB",

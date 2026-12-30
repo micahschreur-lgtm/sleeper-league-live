@@ -1,12 +1,12 @@
 {
-  "published_at_utc": "2026-12-30T05:17:18+00:00",
+  "published_at_utc": "2026-12-30T09:09:39+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
     "name": "Crushers and Gumbies",
     "league_id": "1387638477616607232",
     "season": "2026",
-    "week": 16,
+    "week": 17,
     "status": "post_season",
     "scoring_settings": {
       "sack": 1,
