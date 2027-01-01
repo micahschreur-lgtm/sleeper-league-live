@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2027-01-01T09:09:24+00:00",
+  "published_at_utc": "2027-01-01T13:20:35+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "total_unrostered_count": 752,
@@ -12,7 +12,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 178752,
+      "trending_adds_24h": 173796,
       "sleeper_search_rank": 679
     },
     {
@@ -23,7 +23,7 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 158704,
+      "trending_adds_24h": 154511,
       "sleeper_search_rank": null
     },
     {
@@ -34,7 +34,7 @@
       "status": "Active",
       "injury": "Questionable",
       "slot": "FA",
-      "trending_adds_24h": 147112,
+      "trending_adds_24h": 151095,
       "sleeper_search_rank": 527
     },
     {
@@ -45,7 +45,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 131136,
+      "trending_adds_24h": 137112,
       "sleeper_search_rank": 151
     },
     {
@@ -56,7 +56,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 130176,
+      "trending_adds_24h": 126672,
       "sleeper_search_rank": 686
     },
     {
@@ -67,7 +67,7 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 91698,
+      "trending_adds_24h": 88554,
       "sleeper_search_rank": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 74832,
+      "trending_adds_24h": 73264,
       "sleeper_search_rank": 199
     },
     {
@@ -89,7 +89,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 70476,
+      "trending_adds_24h": 69894,
       "sleeper_search_rank": 679
     },
     {
@@ -100,7 +100,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 50139,
+      "trending_adds_24h": 48798,
       "sleeper_search_rank": 362
     },
     {
@@ -111,7 +111,7 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 33768,
+      "trending_adds_24h": 33450,
       "sleeper_search_rank": null
     },
     {
@@ -122,7 +122,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 31992,
+      "trending_adds_24h": 31296,
       "sleeper_search_rank": 227
     },
     {
@@ -133,7 +133,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 31400,
+      "trending_adds_24h": 31216,
       "sleeper_search_rank": 110
     },
     {
@@ -144,7 +144,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 29463,
+      "trending_adds_24h": 29246,
       "sleeper_search_rank": 695
     },
     {
@@ -155,19 +155,8 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 26535,
+      "trending_adds_24h": 25946,
       "sleeper_search_rank": 468
-    },
-    {
-      "player_id": "11603",
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 23544,
-      "sleeper_search_rank": 126
     },
     {
       "player_id": "6828",
@@ -177,19 +166,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 23240,
+      "trending_adds_24h": 23416,
       "sleeper_search_rank": 688
     },
     {
-      "player_id": "13293",
-      "name": "Ja'Kobi Lane",
-      "position": "WR",
-      "team": "BAL",
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 16984,
-      "sleeper_search_rank": 147
+      "trending_adds_24h": 23274,
+      "sleeper_search_rank": 126
     },
     {
       "player_id": "13301",
@@ -199,19 +188,19 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 16767,
+      "trending_adds_24h": 16305,
       "sleeper_search_rank": 156
     },
     {
-      "player_id": "13303",
-      "name": "Cade Klubnik",
-      "position": "QB",
-      "team": "NYJ",
+      "player_id": "13293",
+      "name": "Ja'Kobi Lane",
+      "position": "WR",
+      "team": "BAL",
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 15975,
-      "sleeper_search_rank": 398
+      "trending_adds_24h": 16068,
+      "sleeper_search_rank": 147
     },
     {
       "player_id": "12467",
@@ -221,8 +210,30 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14892,
+      "trending_adds_24h": 16014,
       "sleeper_search_rank": 222
+    },
+    {
+      "player_id": "13303",
+      "name": "Cade Klubnik",
+      "position": "QB",
+      "team": "NYJ",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 15147,
+      "sleeper_search_rank": 398
+    },
+    {
+      "player_id": "13324",
+      "name": "Matt Hibner",
+      "position": "TE",
+      "team": "BAL",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 14798,
+      "sleeper_search_rank": 504
     },
     {
       "player_id": "9225",
@@ -232,7 +243,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14854,
+      "trending_adds_24h": 14672,
       "sleeper_search_rank": 147
     },
     {
@@ -243,7 +254,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14674,
+      "trending_adds_24h": 14328,
       "sleeper_search_rank": 103
     },
     {
@@ -254,19 +265,8 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 14487,
+      "trending_adds_24h": 14190,
       "sleeper_search_rank": null
-    },
-    {
-      "player_id": "13324",
-      "name": "Matt Hibner",
-      "position": "TE",
-      "team": "BAL",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 14294,
-      "sleeper_search_rank": 504
     },
     {
       "player_id": "9754",
@@ -276,7 +276,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 12341,
+      "trending_adds_24h": 11858,
       "sleeper_search_rank": 104
     },
     {
@@ -287,7 +287,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 10805,
+      "trending_adds_24h": 10725,
       "sleeper_search_rank": 129
     },
     {
@@ -298,7 +298,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 10144,
+      "trending_adds_24h": 9760,
       "sleeper_search_rank": 73
     },
     {
@@ -309,7 +309,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 8430,
+      "trending_adds_24h": 8532,
       "sleeper_search_rank": 487
     },
     {
@@ -320,7 +320,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 8168,
+      "trending_adds_24h": 8192,
       "sleeper_search_rank": 375
     },
     {
@@ -331,7 +331,7 @@
       "status": "Inactive",
       "injury": "IR",
       "slot": "FA",
-      "trending_adds_24h": 7416,
+      "trending_adds_24h": 7170,
       "sleeper_search_rank": 8
     },
     {
@@ -342,7 +342,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 7317,
+      "trending_adds_24h": 7140,
       "sleeper_search_rank": 92
     },
     {
@@ -364,7 +364,7 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 6475,
+      "trending_adds_24h": 6461,
       "sleeper_search_rank": null
     },
     {
@@ -375,30 +375,8 @@
       "status": "",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 5858,
+      "trending_adds_24h": 5795,
       "sleeper_search_rank": null
-    },
-    {
-      "player_id": "12494",
-      "name": "Kyle McCord",
-      "position": "QB",
-      "team": "MIA",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 5592,
-      "sleeper_search_rank": 608
-    },
-    {
-      "player_id": "11637",
-      "name": "Keon Coleman",
-      "position": "WR",
-      "team": "BUF",
-      "status": "Active",
-      "injury": "",
-      "slot": "FA",
-      "trending_adds_24h": 5508,
-      "sleeper_search_rank": 206
     },
     {
       "player_id": "4035",
@@ -408,8 +386,30 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 5392,
+      "trending_adds_24h": 5608,
       "sleeper_search_rank": 119
+    },
+    {
+      "player_id": "11637",
+      "name": "Keon Coleman",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 5454,
+      "sleeper_search_rank": 206
+    },
+    {
+      "player_id": "12494",
+      "name": "Kyle McCord",
+      "position": "QB",
+      "team": "MIA",
+      "status": "Active",
+      "injury": "",
+      "slot": "FA",
+      "trending_adds_24h": 5444,
+      "sleeper_search_rank": 608
     },
     {
       "player_id": "9230",
@@ -419,7 +419,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 5152,
+      "trending_adds_24h": 5048,
       "sleeper_search_rank": 677
     },
     {
@@ -430,7 +430,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 4858,
+      "trending_adds_24h": 4767,
       "sleeper_search_rank": 573
     },
     {
@@ -441,7 +441,7 @@
       "status": "Active",
       "injury": "",
       "slot": "FA",
-      "trending_adds_24h": 4725,
+      "trending_adds_24h": 4509,
       "sleeper_search_rank": 96
     },
     {
