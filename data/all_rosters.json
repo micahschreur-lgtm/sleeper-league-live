@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2027-01-01T17:01:58+00:00",
+  "published_at_utc": "2027-01-01T20:58:04+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -958,7 +958,7 @@
           "team": "DEN",
           "status": "Active",
           "injury": "",
-          "slot": "QB"
+          "slot": "BN"
         },
         {
           "player_id": "11624",
@@ -1075,7 +1075,7 @@
           "team": "HOU",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "QB"
         },
         {
           "player_id": "SF",
