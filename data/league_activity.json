@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2026-12-31T20:57:44+00:00",
+  "published_at_utc": "2027-01-01T01:33:26+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "current_week_transactions": [
@@ -77,7 +77,7 @@
       "roster_id": 1,
       "team": "The Commish",
       "matchup_id": 2,
-      "points": 0
+      "points": 8.3
     },
     {
       "roster_id": 2,
@@ -89,13 +89,13 @@
       "roster_id": 3,
       "team": "ConnorBassage",
       "matchup_id": 3,
-      "points": 0
+      "points": 9
     },
     {
       "roster_id": 4,
       "team": "Team",
       "matchup_id": null,
-      "points": 0
+      "points": 2.2
     },
     {
       "roster_id": 5,
@@ -119,19 +119,19 @@
       "roster_id": 8,
       "team": "Fishsayglubglub",
       "matchup_id": 1,
-      "points": 0
+      "points": 0.1
     },
     {
       "roster_id": 9,
       "team": "jackroze21",
       "matchup_id": null,
-      "points": 0
+      "points": 1.9
     },
     {
       "roster_id": 10,
       "team": "Melby Sucks ",
       "matchup_id": 4,
-      "points": 0
+      "points": 0.3
     }
   ]
 }
