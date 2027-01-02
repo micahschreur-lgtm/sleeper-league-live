@@ -1,5 +1,5 @@
 {
-  "published_at_utc": "2027-01-02T13:13:01+00:00",
+  "published_at_utc": "2027-01-02T16:55:29+00:00",
   "source": "Sleeper API via read-only Apps Script feed",
   "league_id": "1387638477616607232",
   "league": {
@@ -166,7 +166,7 @@
           "team": "DEN",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "FLEX"
         },
         {
           "player_id": "12506",
@@ -211,7 +211,7 @@
           "team": "DAL",
           "status": "Active",
           "injury": "Doubtful",
-          "slot": "FLEX"
+          "slot": "BN"
         },
         {
           "player_id": "6794",
@@ -730,7 +730,7 @@
           "team": "NO",
           "status": "Active",
           "injury": "Questionable",
-          "slot": "RB"
+          "slot": "BN"
         },
         {
           "player_id": "11620",
@@ -766,7 +766,7 @@
           "team": "SF",
           "status": "Active",
           "injury": "",
-          "slot": "BN"
+          "slot": "RB"
         },
         {
           "player_id": "4217",
